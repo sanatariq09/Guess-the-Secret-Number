@@ -1,25 +1,25 @@
 # 🎯 Guess the Secret Number
 
-A simple **Number Guessing Game** built with **JavaScript** and **Node.js**. The player has **5 attempts** to guess the secret number. The game provides helpful hints like **Too Low**, **Too High**, **You're Close**, and **You're Very Close**.
+A simple command-line **Number Guessing Game** developed using **JavaScript** and **Node.js**. The player has five attempts to guess the secret number, and the game provides hints after each incorrect guess.
 
 ---
 
-## 📌 Features
+## ✨ Features
 
 - 🔢 Secret number is **25**
 - 🎮 Maximum **5 attempts**
-- 📉 Displays **Too Low!** if the guess is smaller
-- 📈 Displays **Too High!** if the guess is greater
-- 🔥 Displays **You're Very Close!** when the guess is only 1 number away
-- 😊 Displays **You're Close! Keep Trying.** when the guess is within 3 numbers
-- 🎉 Congratulates the player when the correct number is guessed
-- ❌ Shows **Game Over** after 5 incorrect attempts
+- 📉 Displays **Too Low!** if the guess is smaller than the secret number.
+- 📈 Displays **Too High!** if the guess is greater than the secret number.
+- 🔥 Displays **You're Very Close!** if the guess is only **1 number away**.
+- 😊 Displays **You're Close! Keep Trying.** if the guess is within **3 numbers**.
+- 🎉 Displays a success message when the correct number is guessed.
+- ❌ Ends the game after 5 unsuccessful attempts and reveals the secret number.
 
 ---
 
 ## 🛠 Technologies Used
 
-- JavaScript
+- JavaScript (ES6)
 - Node.js
 - Readline Module
 
@@ -28,7 +28,7 @@ A simple **Number Guessing Game** built with **JavaScript** and **Node.js**. The
 ## 📂 Project Structure
 
 ```
-Guess the Secret Number/
+Guess-the-Secret-Number/
 │── secretProgram.js
 │── README.md
 └── screenshots/
@@ -38,11 +38,27 @@ Guess the Secret Number/
 
 ---
 
-## 🚀 How to Run
+## 🚀 Getting Started
 
-1. Open the project in VS Code.
-2. Open the terminal.
-3. Run the following command:
+### Prerequisites
+
+- Node.js installed on your computer.
+
+### Run the Project
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/sanatariq09/Guess-the-Secret-Number.git
+```
+
+2. Open the project folder:
+
+```bash
+cd Guess-the-Secret-Number
+```
+
+3. Run the program:
 
 ```bash
 node secretProgram.js
@@ -50,23 +66,19 @@ node secretProgram.js
 
 ---
 
-## 🖥 Screenshot 1
+## 📸 Screenshots
 
-### Game Start
+### 🎮 Game Start
 
 ![Game Start](screenshots/screenshot1.png)
 
----
-
-## 🖥 Screenshot 2
-
-### Correct Guess
+### 🎉 Correct Guess
 
 ![Correct Guess](screenshots/screenshot2.png)
 
 ---
 
-## 💻 Example Output
+## 💻 Sample Output
 
 ```text
 Enter your guess (5 attempts left): 24
@@ -87,9 +99,19 @@ Enter your guess (3 attempts left): 25
 - Functions
 - If...Else Statements
 - User Input
-- Recursion
 - Conditional Logic
-- Node.js Readline Module
+- Recursion
+- Node.js Readline
+
+---
+
+## 🔮 Future Improvements
+
+- Generate a random secret number.
+- Add Easy, Medium, and Hard difficulty levels.
+- Add score tracking.
+- Allow the user to play multiple rounds.
+- Validate invalid inputs.
 
 ---
 
@@ -97,11 +119,8 @@ Enter your guess (3 attempts left): 25
 
 **Sana Tariq**
 
+GitHub: https://github.com/sanatariq09
+
 ---
 
-## ⭐ Future Improvements
-
-- Generate a random secret number
-- Add difficulty levels (Easy, Medium, Hard)
-- Keep track of high scores
-- Allow the player to play again without restarting the program
+⭐ If you like this project, don't forget to star the repository!
